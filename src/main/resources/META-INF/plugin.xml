@@ -1,10 +1,10 @@
 <idea-plugin>
   <id>com.harshalkudale.nervedeck.companion</id>
   <name>NerveDeck Companion</name>
-  <vendor url="https://nervedeck.harshalkudale.com" email="support@harshalkudale.com">NerveDeck</vendor>
+  <vendor url="https://github.com/NerveDeck/nervedeck">NerveDeck</vendor>
 
   <description><![CDATA[
-    <p>Lets the <a href="https://nervedeck.harshalkudale.com">NerveDeck</a> dial and deck control your JetBrains IDE:
+    <p>Lets the <a href="https://github.com/NerveDeck/nervedeck">NerveDeck</a> dial and deck control your JetBrains IDE:
     Run and Debug (by configuration name), stepping, Search Everywhere, the terminal, and any IDE action by its ID.</p>
     <p>Works with IntelliJ IDEA, Android Studio, PyCharm, WebStorm, GoLand, Rider, CLion and the other IntelliJ-based IDEs.</p>
     <h3>Setup</h3>
