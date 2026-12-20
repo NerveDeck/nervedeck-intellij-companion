@@ -24,14 +24,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The NerveDeck `intellij` plugin, built from source, so the tests drive the real thing.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: NerveDeck/nervedeck-plugins
           ref: ${{ inputs.plugins_ref || 'master' }}
           path: nervedeck-plugins
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: NerveDeck/nervedeck-sdk
           path: nervedeck-sdk
@@ -44,14 +44,14 @@ jobs:
         if: hashFiles('nervedeck-plugins/intellij/Cargo.toml') != ''
         working-directory: nervedeck-plugins
         run: cargo build --release -p intellij
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Test (drives the real NerveDeck plugin)
         if: hashFiles('nervedeck-plugins/intellij/Cargo.toml') != ''
         env:
@@ -62,11 +62,11 @@ jobs:
         run: ./gradlew buildPlugin --console=plain
       - name: Verify against IntelliJ 2024.3, 2025.3 and 2026.3
         run: ./gradlew verifyPlugin --console=plain
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: nervedeck-intellij-companion
           path: build/distributions/*.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: test-reports
