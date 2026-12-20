@@ -1,6 +1,6 @@
 # NerveDeck Companion for JetBrains IDEs
 
-Lets the [NerveDeck](https://nervedeck.harshalkudale.com) dial and deck control IntelliJ IDEA, Android
+Lets the [NerveDeck](https://github.com/NerveDeck/nervedeck) dial and deck control IntelliJ IDEA, Android
 Studio, PyCharm, WebStorm, GoLand, Rider, CLion and the other IntelliJ-based IDEs (2024.3 and newer).
 
 NerveDeck's **IntelliJ IDE** plugin calls this plugin's local action server instead of sending
@@ -35,9 +35,15 @@ action by its ID (**Customized Action**). To find an ID, use **Tools → NerveDe
 
 The plugin sends nothing anywhere and collects no data. Its server listens only on `127.0.0.1` and
 refuses requests from web pages. See [PRIVACY.md](PRIVACY.md) and the
-[NerveDeck privacy policy](https://nervedeck.harshalkudale.com/legal/privacy).
+[NerveDeck privacy policy](https://github.com/NerveDeck/nervedeck/blob/master/app/src/legal/privacy.md).
 
 ## Development
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). This is one of the
 [NerveDeck companions](https://github.com/NerveDeck/nervedeck-companion).
+
+## License
+
+GNU AGPL 3.0 or later, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) (versions released before were MIT).
+Contributions go under the [CLA](https://github.com/NerveDeck/.github/blob/master/CLA.md). "NerveDeck" is a
+trademark, see [TRADEMARKS](https://github.com/NerveDeck/.github/blob/master/TRADEMARKS.md).
