@@ -1,5 +1,13 @@
 # NerveDeck Companion for JetBrains IDEs
 
+[![CI](https://github.com/NerveDeck/nervedeck-intellij-companion/actions/workflows/ci.yml/badge.svg)](https://github.com/NerveDeck/nervedeck-intellij-companion/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/NerveDeck/nervedeck-intellij-companion?display_name=tag)](https://github.com/NerveDeck/nervedeck-intellij-companion/releases)
+[![Downloads](https://img.shields.io/github/downloads/NerveDeck/nervedeck-intellij-companion/total)](https://github.com/NerveDeck/nervedeck-intellij-companion/releases)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/NerveDeck/nervedeck-intellij-companion?style=flat)](https://github.com/NerveDeck/nervedeck-intellij-companion/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 Lets the [NerveDeck](https://github.com/NerveDeck/nervedeck) dial and deck control IntelliJ IDEA, Android
 Studio, PyCharm, WebStorm, GoLand, Rider, CLion and the other IntelliJ-based IDEs (2024.3 and newer).
 
@@ -41,13 +49,6 @@ refuses requests from web pages. See [PRIVACY.md](PRIVACY.md) and the
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). This is one of the
 [NerveDeck companions](https://github.com/NerveDeck/nervedeck-companion).
-
-## Support
-
-If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 ## License
 
